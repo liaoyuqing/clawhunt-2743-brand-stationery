@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" role="img">
+<title>MERIDIAN A4 信纸 · 续页</title>
+<rect x="20" y="12" width="9" height="9" rx="0.9" fill="none" stroke="#12213A" stroke-width="0.67"/>
+<path d="M 21.98 14.7 L 21.98 18.3 L 24.5 15.96 L 27.02 18.3 L 27.02 14.7" fill="none" stroke="#12213A" stroke-width="0.67" stroke-linejoin="round"/>
+<rect x="21.98" y="19.61" width="1.08" height="0.45" fill="#B08A4F"/>
+<text x="190" y="18.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="8.5" fill="#4A5768" text-anchor="end">第 2 页 / 共 2 页</text>
+<rect x="20" y="30.4" width="170" height="0.23" fill="#C9CDD4"/>
+<rect x="20" y="285.8" width="170" height="0.23" fill="#C9CDD4"/>
+</svg>

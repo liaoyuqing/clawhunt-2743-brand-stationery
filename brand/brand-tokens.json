@@ -1,0 +1,79 @@
+{
+  "brand": {
+    "name": "MERIDIAN 会员空间",
+    "latin": "MERIDIAN",
+    "cjk": "会员空间",
+    "descriptor": "MEMBER SPACE PLATFORM",
+    "tagline": "连接空间、资源与会员企业"
+  },
+  "colors": {
+    "ink": "#12213A",
+    "ink_soft": "#4A5768",
+    "gold": "#B08A4F",
+    "gold_soft": "#D9C7A7",
+    "paper": "#FBFAF7",
+    "rule": "#C9CDD4",
+    "cmyk": {
+      "ink": [0.78, 0.62, 0.32, 0.72],
+      "ink_soft": [0.63, 0.46, 0.30, 0.36],
+      "gold": [0.18, 0.33, 0.68, 0.08],
+      "paper": [0.01, 0.01, 0.02, 0.0],
+      "black": [0.0, 0.0, 0.0, 1.0]
+    }
+  },
+  "grid": {
+    "page": "A4",
+    "page_mm": [210, 297],
+    "margin_top_mm": 32,
+    "margin_bottom_mm": 22,
+    "margin_left_mm": 20,
+    "margin_right_mm": 20,
+    "columns": 12,
+    "gutter_mm": 3,
+    "column_mm": 11.4167,
+    "baseline_mm": 4.5,
+    "header_band_mm": [12, 30],
+    "footer_band_mm": [10, 22],
+    "header_distance_mm": 12,
+    "footer_distance_mm": 13
+  },
+  "typography": {
+    "heading": {"cjk": "Microsoft YaHei", "latin": "Arial", "fallback": ["PingFang SC", "Noto Sans SC", "Helvetica"]},
+    "body": {"cjk": "SimSun", "latin": "Times New Roman", "fallback": ["Songti SC", "Noto Serif SC", "Liberation Serif"]},
+    "caption": {"cjk": "Microsoft YaHei", "latin": "Arial", "fallback": ["PingFang SC", "Helvetica"]}
+  },
+  "envelopes": {
+    "DL": {
+      "trim_mm": [220, 110],
+      "bleed_mm": 3,
+      "design": {
+        "logo_h_mm": 8.0,
+        "logo_x_mm": 14.0,
+        "logo_top_mm": 16.0,
+        "strip_mm": 7.0,
+        "flap_mm": 52.0,
+        "seal_mm": 7.5,
+        "block_bottom_mm": 12.0
+      }
+    },
+    "C4": {
+      "trim_mm": [229, 324],
+      "bleed_mm": 3,
+      "design": {
+        "logo_h_mm": 9.5,
+        "logo_x_mm": 20.0,
+        "logo_top_mm": 22.0,
+        "strip_mm": 9.0,
+        "flap_mm": 68.0,
+        "seal_mm": 9.0,
+        "block_bottom_mm": 20.0
+      }
+    }
+  },
+  "contacts": {
+    "address": "示范市示范新区示例大道 88 号 3 层",
+    "phone": "000-0000 0000",
+    "email": "hello@example.com",
+    "site": "example.com"
+  }
+}

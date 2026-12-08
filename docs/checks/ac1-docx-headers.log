@@ -1,0 +1,13 @@
+# ac1 docx headers
+
+PASS ac1.titlePg  w:titlePg present=True
+PASS ac1.both_headers  header parts first/default = ['default', 'first']
+PASS ac1.first_distinct  first=word/header1.xml default=word/header2.xml
+PASS ac1.first_logo_60mm  first logo width=60.0 mm (expect 60.0 +-0.3)
+PASS ac1.first_no_page_field  first header fields=[]
+PASS ac1.default_logo_9mm  continuation logo width=9.0 mm (expect 9.0 +-0.3)
+PASS ac1.default_page_fields  continuation header fields=['PAGE', 'NUMPAGES']
+PASS ac1.logo_dpi_300  effective logo dpi=801.5 (expect >=300, bitmap at 2x)
+PASS ac1.first_footer_contacts  first footer text=示范市示范新区示例大道 88 号 3 层  ·  电话 000-0000 000
+PASS ac1.continuation_footer_empty  continuation footer text=''
+PASS ac1.screenshots  letterhead-docx-p1.png=251781 bytes, letterhead-docx-p2.png=104578 bytes, identical=False

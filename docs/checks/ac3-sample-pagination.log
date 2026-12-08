@@ -1,0 +1,9 @@
+# ac3 sample pagination
+
+PASS ac3.titlePg  single section=True, titlePg=True
+PASS ac3.page_count  exported pages=2
+PASS ac3.page2_header  page 2 header quote='第 2 页 / 共 2 页'
+PASS ac3.page2_no_contacts  page 2 contains the first-page contact bar=False
+PASS ac3.page1_full_logo  page 1 header logo widths=[60.01]
+PASS ac3.page2_small_logo  page 2 header logo widths=[9.0]
+PASS ac3.screenshots  sample-letter-p1.png=304345 bytes, sample-letter-p2.png=125547 bytes

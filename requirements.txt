@@ -1,0 +1,7 @@
+# Pinned to the versions used for the shipped artefacts.
+python-docx==1.2.0
+reportlab==4.3.0
+PyMuPDF==1.26.5
+pypdf==6.1.1
+Pillow==13.0.0
+pytest==8.4.2

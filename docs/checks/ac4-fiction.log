@@ -1,0 +1,8 @@
+# ac4 fiction
+
+PASS ac4.recipient  sample letter recipient='示例科技有限公司' found=True
+PASS ac4.signature  sample letter signature='张三（虚构）' found=True
+PASS ac4.signature_marked  occurrences of the name without the fictional marker=[]
+PASS ac4.no_real_entities  real entity hits=[] (scanned 5 texts)
+PASS ac4.sample_domains  e-mail domains=['example.com'], unexpected=[]
+PASS ac4.sample_phone  phone numbers=['000-0000 0000']

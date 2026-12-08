@@ -1,0 +1,6 @@
+# print letterhead
+
+PASS letterhead.a4  page sizes=[(210.0, 297.0), (210.0, 297.0)] mm (expect 210x297)
+PASS letterhead.p1_contacts  page 1 contact bar found=True
+PASS letterhead.p2_page_number  page 2 footer text='第 2 页 / 共 2 页'
+PASS letterhead.vector_logo  raster images per page=[0, 0], vector paths per page=[6, 5]

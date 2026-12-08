@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="229mm" height="324mm" viewBox="0 0 229 324" role="img">
+<title>MERIDIAN C4 信封 · 正面</title>
+<rect x="0" y="0" width="229" height="324" fill="#FBFAF7"/>
+<rect x="0" y="0" width="9" height="324" fill="#12213A"/>
+<rect x="20" y="22" width="9.5" height="9.5" rx="0.95" fill="none" stroke="#12213A" stroke-width="0.71"/>
+<path d="M 22.09 24.85 L 22.09 28.65 L 24.75 26.18 L 27.41 28.65 L 27.41 24.85" fill="none" stroke="#12213A" stroke-width="0.71" stroke-linejoin="round"/>
+<rect x="22.09" y="30.03" width="1.14" height="0.48" fill="#B08A4F"/>
+<text x="33.11" y="28.65" font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-size="5.23" fill="#12213A" text-anchor="start" font-weight="bold" letter-spacing="0.84">MERIDIAN</text>
+<rect x="57.14" y="22.95" width="0.26" height="7.6" fill="#B08A4F"/>
+<text x="59.99" y="28.84" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="3.99" fill="#12213A" text-anchor="start">会员空间</text>
+<text x="20" y="275.17" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="6.2" fill="#12213A" text-anchor="start">MERIDIAN 会员空间</text>
+<text x="20" y="284.78" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="6.2" fill="#12213A" text-anchor="start">示范市示范新区示例大道 88 号 3 层</text>
+<text x="20" y="294.39" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="6.2" fill="#12213A" text-anchor="start">电话 000-0000 0000</text>
+<text x="20" y="304" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="6.2" fill="#12213A" text-anchor="start">hello@example.com  ·  example.com</text>
+<text x="217" y="305.4" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="5.6" fill="#B08A4F" text-anchor="end" letter-spacing="1.4">MEMBER SPACE PLATFORM</text>
+</svg>

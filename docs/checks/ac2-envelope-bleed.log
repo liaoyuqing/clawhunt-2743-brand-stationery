@@ -1,0 +1,8 @@
+# ac2 envelope bleed
+
+PASS ac2.c4.page_size  media boxes=[(235.0, 330.0), (235.0, 330.0)] mm, expect (235.0, 330.0) mm (trim 229.0x324.0 + 3 mm bleed)
+PASS ac2.c4.trimbox  TrimBox=[(3.0, 3.0, 232.0, 327.0), (3.0, 3.0, 232.0, 327.0)] mm, expect (3, 3, 232.0, 327.0)
+PASS ac2.c4.crop_marks  segments inside the bleed band per page=[8, 8] (expect >=8)
+PASS ac2.dl.page_size  media boxes=[(226.0, 116.0), (226.0, 116.0)] mm, expect (226.0, 116.0) mm (trim 220.0x110.0 + 3 mm bleed)
+PASS ac2.dl.trimbox  TrimBox=[(3.0, 3.0, 223.0, 113.0), (3.0, 3.0, 223.0, 113.0)] mm, expect (3, 3, 223.0, 113.0)
+PASS ac2.dl.crop_marks  segments inside the bleed band per page=[8, 9] (expect >=8)

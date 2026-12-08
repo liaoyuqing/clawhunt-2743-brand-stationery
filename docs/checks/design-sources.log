@@ -1,0 +1,8 @@
+# design sources
+
+PASS design.letterhead-first.svg  width x height=210.0x297.0 mm (expect 210x297), <image> nodes=0, brand text=True
+PASS design.letterhead-continuation.svg  width x height=210.0x297.0 mm (expect 210x297), <image> nodes=0, brand text=True
+PASS design.envelope-dl-front.svg  width x height=220.0x110.0 mm (expect 220x110), <image> nodes=0, brand text=True
+PASS design.envelope-dl-back.svg  width x height=220.0x110.0 mm (expect 220x110), <image> nodes=0, brand text=True
+PASS design.envelope-c4-front.svg  width x height=229.0x324.0 mm (expect 229x324), <image> nodes=0, brand text=True
+PASS design.envelope-c4-back.svg  width x height=229.0x324.0 mm (expect 229x324), <image> nodes=0, brand text=True

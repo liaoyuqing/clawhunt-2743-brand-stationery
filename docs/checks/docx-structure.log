@@ -1,0 +1,37 @@
+# DOCX structure
+
+letterhead_template.docx
+  titlePg=True  sections=1
+  page=595.30 x 841.90 mm  margins(twips)={'top': 1814, 'right': 1134, 'bottom': 1247, 'left': 1134, 'header': 680, 'footer': 737}
+  header[default] word/header2.xml
+    text='第 2 页 / 共 2 页'  fields=['PAGE', 'NUMPAGES']
+    image=word/media/image2.png 9.00 x 9.00 mm, 284 x 284 px, 801.5 dpi
+  header[first] word/header1.xml
+    text=''  fields=[]
+    image=word/media/image1.png 60.00 x 8.52 mm, 2000 x 284 px, 846.7 dpi
+  footer[default] word/footer2.xml  text=''
+  footer[first] word/footer1.xml  text='示范市示范新区示例大道 88 号 3 层  ·  电话 000-0000 0000  ·  hello@example.com  ·  ex'
+  font fallbacks=[('Arial', 'Helvetica'), ('Microsoft YaHei', 'PingFang SC'), ('SimSun', 'Songti SC'), ('Times New Roman', 'Liberation Serif')]
+  brand styles=['正文', '标题', '小标题', '落款']
+    正文 {'eastAsia': 'SimSun', 'ascii': 'Times New Roman', 'size_pt': 12.0}
+    标题 {'eastAsia': 'Microsoft YaHei', 'ascii': 'Arial', 'size_pt': 16.0}
+    小标题 {'eastAsia': 'Microsoft YaHei', 'ascii': 'Arial', 'size_pt': 13.0}
+    落款 {'eastAsia': 'SimSun', 'ascii': 'Times New Roman', 'size_pt': 12.0}
+
+sample_letter.docx
+  titlePg=True  sections=1
+  page=595.30 x 841.90 mm  margins(twips)={'top': 1814, 'right': 1134, 'bottom': 1247, 'left': 1134, 'header': 680, 'footer': 737}
+  header[default] word/header2.xml
+    text='第 2 页 / 共 2 页'  fields=['PAGE', 'NUMPAGES']
+    image=word/media/image2.png 9.00 x 9.00 mm, 284 x 284 px, 801.5 dpi
+  header[first] word/header1.xml
+    text=''  fields=[]
+    image=word/media/image1.png 60.00 x 8.52 mm, 2000 x 284 px, 846.7 dpi
+  footer[default] word/footer2.xml  text=''
+  footer[first] word/footer1.xml  text='示范市示范新区示例大道 88 号 3 层  ·  电话 000-0000 0000  ·  hello@example.com  ·  ex'
+  font fallbacks=[('Arial', 'Helvetica'), ('Microsoft YaHei', 'PingFang SC'), ('SimSun', 'Songti SC'), ('Times New Roman', 'Liberation Serif')]
+  brand styles=['正文', '标题', '小标题', '落款']
+    正文 {'eastAsia': 'SimSun', 'ascii': 'Times New Roman', 'size_pt': 12.0}
+    标题 {'eastAsia': 'Microsoft YaHei', 'ascii': 'Arial', 'size_pt': 16.0}
+    小标题 {'eastAsia': 'Microsoft YaHei', 'ascii': 'Arial', 'size_pt': 13.0}
+    落款 {'eastAsia': 'SimSun', 'ascii': 'Times New Roman', 'size_pt': 12.0}

@@ -1,0 +1,20 @@
+# Page geometry
+
+letterhead_a4_print.pdf  (A4 letterhead, print ready)
+  pages=2
+  p1 media=210.00 x 297.00 mm  TrimBox=(0.00, 0.00, 210.00, 297.00) mm  trim=210.00 x 297.00 mm
+  p2 media=210.00 x 297.00 mm  TrimBox=(0.00, 0.00, 210.00, 297.00) mm  trim=210.00 x 297.00 mm
+
+envelope_dl_print.pdf  (DL envelope, print ready)
+  pages=2
+  p1 media=226.00 x 116.00 mm  TrimBox=(3.00, 3.00, 223.00, 113.00) mm  trim=220.00 x 110.00 mm
+  p2 media=226.00 x 116.00 mm  TrimBox=(3.00, 3.00, 223.00, 113.00) mm  trim=220.00 x 110.00 mm
+
+envelope_c4_print.pdf  (C4 envelope, print ready)
+  pages=2
+  p1 media=235.00 x 330.00 mm  TrimBox=(3.00, 3.00, 232.00, 327.00) mm  trim=229.00 x 324.00 mm
+  p2 media=235.00 x 330.00 mm  TrimBox=(3.00, 3.00, 232.00, 327.00) mm  trim=229.00 x 324.00 mm
+
+letterhead_template.docx
+  page=595.30 x 841.90 mm  margins(twips)={'top': 1814, 'right': 1134, 'bottom': 1247, 'left': 1134, 'header': 680, 'footer': 737}
+  bleed reference: envelope pages carry 3.0 mm on every side (media - trim)

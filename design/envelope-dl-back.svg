@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="110mm" viewBox="0 0 220 110" role="img">
+<title>MERIDIAN DL 信封 · 背面</title>
+<rect x="0" y="0" width="220" height="110" fill="#FBFAF7"/>
+<path d="M 0 0 L 110 52 L 220 0" fill="none" stroke="#D9C7A7" stroke-width="0.4"/>
+<circle cx="110" cy="52" r="7.5" fill="#FBFAF7" stroke="#B08A4F" stroke-width="0.7"/>
+<rect x="106.1" y="48.1" width="7.8" height="7.8" rx="0.78" fill="none" stroke="#12213A" stroke-width="0.59"/>
+<path d="M 107.82 50.44 L 107.82 53.56 L 110 51.53 L 112.18 53.56 L 112.18 50.44" fill="none" stroke="#12213A" stroke-width="0.59" stroke-linejoin="round"/>
+<rect x="107.82" y="54.69" width="0.94" height="0.39" fill="#B08A4F"/>
+<text x="110" y="102" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="5.6" fill="#B08A4F" text-anchor="middle" letter-spacing="1.4">M E M B E R   S P A C E</text>
+</svg>
