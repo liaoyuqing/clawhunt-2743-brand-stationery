@@ -24,7 +24,7 @@ python scripts/check_deliverables.py   # 写入 docs/checks/ac1-docx-headers.log
 | `ac1.logo_dpi_300` | ≥ 300 dpi | 801.5 dpi |
 | `ac1.first_footer_contacts` | 首页页脚含联系信息 | 命中 |
 | `ac1.continuation_footer_empty` | 续页页脚无联系信息 | 空 |
-| `ac1.screenshots` | 两张截图存在且不同 | 251815 / 104579 字节 |
+| `ac1.screenshots` | 两张截图存在且不同 | 251781 / 104578 字节 |
 
 失败长相：缺 `w:titlePg` 时 `ac1.titlePg  w:titlePg present=False`；首页标志改成 40 mm 时
 `ac1.first_logo_60mm  first logo width=40.0 mm (expect 60.0 +-0.3)`。负向用例见
@@ -61,7 +61,7 @@ python scripts/verify.py | grep ac3
 | `ac3.page1_full_logo` | 首页标志 60 mm | 60.01 mm |
 | `ac3.page2_small_logo` | 续页标志 9 mm | 9.0 mm |
 | `ac3.page2_no_contacts` | 续页无联系信息条 | True |
-| `ac3.screenshots` | 两页截图不同 | 304375 / 125548 字节 |
+| `ac3.screenshots` | 两页截图不同 | 304345 / 125547 字节 |
 
 失败长相：续页没换页眉时第 2 页页眉仍为 60 mm 标志且无页码，`ac3.page2_header` 与
 `ac3.page2_small_logo` 同时失败。
