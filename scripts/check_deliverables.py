@@ -31,6 +31,7 @@ PREFIX_TO_LOG = {
     "ac2": "ac2-envelope-bleed.log",
     "ac3": "ac3-sample-pagination.log",
     "ac4": "ac4-fiction.log",
+    "ac5": "ac5-electronic-pdf.log",
     "design": "design-sources.log",
 }
 
@@ -46,6 +47,7 @@ def _sizes_log() -> list[str]:
     lines = ["# Page geometry", ""]
     for name, label in (
         ("letterhead_a4_print.pdf", "A4 letterhead, print ready"),
+        ("letterhead_electronic.pdf", "A4 letterhead, template exported to printable PDF"),
         ("envelope_dl_print.pdf", "DL envelope, print ready"),
         ("envelope_c4_print.pdf", "C4 envelope, print ready"),
     ):

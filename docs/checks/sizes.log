@@ -5,6 +5,11 @@ letterhead_a4_print.pdf  (A4 letterhead, print ready)
   p1 media=210.00 x 297.00 mm  TrimBox=(0.00, 0.00, 210.00, 297.00) mm  trim=210.00 x 297.00 mm
   p2 media=210.00 x 297.00 mm  TrimBox=(0.00, 0.00, 210.00, 297.00) mm  trim=210.00 x 297.00 mm
 
+letterhead_electronic.pdf  (A4 letterhead, template exported to printable PDF)
+  pages=2
+  p1 media=210.01 x 297.00 mm  TrimBox=(0.00, 0.00, 210.01, 297.00) mm  trim=210.01 x 297.00 mm
+  p2 media=210.01 x 297.00 mm  TrimBox=(0.00, 0.00, 210.01, 297.00) mm  trim=210.01 x 297.00 mm
+
 envelope_dl_print.pdf  (DL envelope, print ready)
   pages=2
   p1 media=226.00 x 116.00 mm  TrimBox=(3.00, 3.00, 223.00, 113.00) mm  trim=220.00 x 110.00 mm

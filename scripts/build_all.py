@@ -54,17 +54,21 @@ def main(argv: list[str] | None = None) -> int:
     sample = build_sample_letter()
     print("    " + template.name + ", " + sample.name)
 
-    _step(5, total, "DOCX to PDF previews")
+    _step(5, total, "DOCX to PDF: printable electronic letterhead and previews")
     previews: list[Path] = []
+    electronic = OUT / "letterhead_electronic.pdf"
     if args.skip_export:
-        print("    skipped (--skip-export)")
+        print("    SKIP docx-export: --skip-export")
     elif find_soffice() is None:
-        print("    skipped: LibreOffice not found, set SOFFICE_BIN to enable")
+        print("    SKIP docx-export: LibreOffice not found (set SOFFICE_BIN)")
     else:
+        exported = convert_to_pdf(template, OUT)
+        exported.replace(electronic)
+        print("    " + electronic.name)
         for source in (template, sample):
             preview = convert_to_pdf(source, PREVIEW)
             previews.append(preview)
-            print("    " + preview.name)
+            print("    preview/" + preview.name)
 
     _step(6, total, "acceptance screenshots under docs/checks/render")
     render_pages(letterhead, RENDERS, "letterhead-print", dpi=args.dpi)
@@ -73,6 +77,8 @@ def main(argv: list[str] | None = None) -> int:
     for preview in previews:
         prefix = "letterhead-docx" if preview.stem == "letterhead_template" else "sample-letter"
         render_pages(preview, RENDERS, prefix, dpi=args.dpi)
+    if electronic.exists():
+        render_pages(electronic, RENDERS, "letterhead-electronic", dpi=args.dpi)
     print("    rendered " + str(len(list(RENDERS.glob("*.png")))) + " PNG files")
 
     return 0

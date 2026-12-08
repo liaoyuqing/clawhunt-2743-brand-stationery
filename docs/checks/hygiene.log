@@ -1,8 +1,8 @@
 # hygiene
 
-PASS hygiene.credentials  matches=[] (scanned 41 text files)
-PASS hygiene.local_paths  matches=[] (scanned 41 text files)
-PASS hygiene.loopback_hosts  matches=[] (scanned 41 text files)
-PASS hygiene.stubs  matches=[] (scanned 41 text files)
-PASS hygiene.hashes  matches=[] (scanned 41 text files)
+PASS hygiene.credentials  matches=[] (scanned 44 text files)
+PASS hygiene.local_paths  matches=[] (scanned 44 text files)
+PASS hygiene.loopback_hosts  matches=[] (scanned 44 text files)
+PASS hygiene.stubs  matches=[] (scanned 44 text files)
+PASS hygiene.hashes  matches=[] (scanned 44 text files)
 PASS hygiene.no_junk_dirs  junk directories=[]

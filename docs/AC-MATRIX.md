@@ -84,6 +84,24 @@ python scripts/verify.py | grep ac4
 失败长相：把收件方换成真实品牌时 `ac4.no_real_entities  real entity hits=['sample_letter.docx:腾讯']`；
 落款只写「张三」时 `ac4.signature_marked  occurrences ... ['sample_letter.docx@128']`。
 
+## AC5 · 电子信纸导出为可直接打印的 PDF
+
+```bash
+python scripts/verify.py | grep ac5
+```
+
+| 判据 | 期望 | 实测 |
+| --- | --- | --- |
+| `ac5.electronic_pdf_pages` | 2 页、`%PDF-` 开头、`%%EOF` 结尾 | pages=2，header=True，trailer=True |
+| `ac5.electronic_pdf_a4` | 每页 210 × 297 mm | `(210.01, 297.0)` × 2 |
+| `ac5.electronic_headers_differ` | 首页有联系信息条、续页无且带页码，文本层含品牌名与（虚构） | 全部 True |
+
+失败长相：把 `out/letterhead_electronic.pdf` 换成单页 PDF 时
+`ac5.electronic_pdf_pages  pages=1 (expect 2)`；若导出成 Letter 页面，`ac5.electronic_pdf_a4` 报
+`page sizes=[(215.9, 279.4)] mm`。负向用例 `test_ac5_negative_single_page_electronic_pdf`。
+
+三个文件的分工：`letterhead_template.docx` 是可编辑模板；`letterhead_electronic.pdf` 是该模板的直接打印版；
+`letterhead_a4_print.pdf` 是矢量绘制的印刷版（不经 DOCX 导出）。
 ## 附加判据
 
 | 组 | 覆盖 |
@@ -92,4 +110,4 @@ python scripts/verify.py | grep ac4
 | `design.*` | 六张 SVG 的 mm 尺寸、纯矢量无 `<image>`、含品牌字（6 条） |
 | `hygiene.*` | 令牌 / 口令 / 本机绝对路径 / 回环地址 / 未完成标记 / 40 位哈希 / 依赖目录（6 条） |
 
-合计 46 条，全绿时 `verify.py` 与 `check_deliverables.py` 退出码为 0。
+合计 49 条，全绿时 `verify.py` 与 `check_deliverables.py` 退出码为 0。

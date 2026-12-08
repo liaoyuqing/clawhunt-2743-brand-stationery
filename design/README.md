@@ -21,6 +21,6 @@
 
 ## 说明
 
-没有提供 Figma 云端链接：本机没有可用的 Figma 账号，也没有可用的 MCP 通道。等尺寸 SVG 是
-无损、可编辑的替代交付，导入 Figma 后与印刷文件同构；`scripts/verify.py` 的 `design.*` 判据会检查
-六张文件的画布尺寸、纯矢量（不含 `<image>`）与品牌文字。
+六个 SVG 是可直接导入 Figma 编辑的矢量源文件：1 用户单位 = 1 mm，导入后 Frame 即成品尺寸，
+文字保持文本节点，图层与印刷文件同构。逐项导入与检查步骤见 `design/figma-import.md`；
+`scripts/verify.py` 的 `design.*` 判据会校验六张文件的画布尺寸、纯矢量（不含 `<image>`）与品牌文字。

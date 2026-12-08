@@ -75,7 +75,18 @@ MediaBox 即成品尺寸，不写 TrimBox。
 （600 dpi 渲染，有效 801 dpi）与细线；续页页眉含 9 mm 方标、`PAGE` / `NUMPAGES` 域与右对齐制表位
 （170 mm）。段落样式名固定为「正文」「标题」「小标题」「落款」，便于二次编辑时按名套用。
 
-## 7. 容差
+## 7. 三类信纸文件
+
+| 文件 | 来源 | 用途 |
+| --- | --- | --- |
+| `out/letterhead_template.docx` | `make_docx.py` 生成 | 可编辑模板，改品牌与正文 |
+| `out/letterhead_electronic.pdf` | 上述 DOCX 经 LibreOffice 导出（`docx_export.py`） | 到手即打印，版式与模板逐页一致 |
+| `out/letterhead_a4_print.pdf` | `make_letterhead_pdf.py` 矢量绘制 | 专业印刷，标志与线条均为矢量 |
+
+电子信纸 PDF 的判据为 `ac5.electronic_pdf_pages`、`ac5.electronic_pdf_a4`、
+`ac5.electronic_headers_differ`：2 页、210 × 297 mm、首页有联系信息条且续页只有页码与 9 mm 标志。
+
+## 8. 容差
 
 `scripts/verify.py` 的长度判据容差为 ±0.3 mm（PDF 盒换算 72 dpi 点值得出的舍入误差远小于该值）；
 标志位图有效分辨率要求 ≥ 300 dpi（实测 801 dpi）。

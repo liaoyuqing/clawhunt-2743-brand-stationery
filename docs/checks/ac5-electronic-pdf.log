@@ -1,0 +1,5 @@
+# ac5 electronic pdf
+
+PASS ac5.electronic_pdf_pages  pages=2 (expect 2), %PDF- header=True, %%EOF trailer=True
+PASS ac5.electronic_pdf_a4  page sizes=[(210.01, 297.0), (210.01, 297.0)] mm (expect 210x297)
+PASS ac5.electronic_headers_differ  page1 contacts=True page2 contacts=False page2 page number=True brand=True fictional marker=True

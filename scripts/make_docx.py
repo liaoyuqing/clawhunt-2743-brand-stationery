@@ -297,8 +297,8 @@ def _template_content(document) -> None:
         "归档时建议同时保留 .docx 与 PDF：.docx 便于修改联系信息与正文，PDF 用于固定版式。模板中的品牌名称、地址与电话"
         "均为示例，替换时只需改动页脚联系信息条与页眉标志素材，样式与页眉页脚结构无需调整。",
     )
-    _add(document, "落款", "MERIDIAN 会员空间 · 品牌办公室")
-    _add(document, "落款", "2026 年 12 月 8 日")
+    _add(document, "落款", "张三（虚构） · 品牌办公室")
+    _add(document, "落款", "MERIDIAN 会员空间 · 2026 年 12 月 8 日")
 
 
 def _letter_content(document) -> None:

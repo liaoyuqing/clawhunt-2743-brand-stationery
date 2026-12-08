@@ -25,6 +25,7 @@ from verify import (
     check_ac2,
     check_ac3,
     check_ac4,
+    check_ac5,
     check_design,
     check_hygiene,
     check_letterhead_pdf,
@@ -248,3 +249,21 @@ def test_template_brand_styles_exist(root: Path):
 def test_negative_unpatched_font_table(tmp_path: Path, root: Path):
     path = _make_docx(tmp_path / "no-fallback.docx", mark_png=root / "out" / "assets" / "mark-600dpi.png")
     assert docx_report(path)["font_fallbacks"] == {}
+
+# ------------------------------------------------- electronic printable letterhead
+def test_electronic_pdf_is_printable_a4(root: Path):
+    results = check_ac5(root / "out" / "letterhead_electronic.pdf")
+    _assert_ok(results)
+    rows = _rows(results)
+    assert rows["ac5.electronic_pdf_pages"].ok
+    assert rows["ac5.electronic_pdf_a4"].ok
+
+
+def test_ac5_negative_single_page_electronic_pdf(tmp_path: Path):
+    broken = tmp_path / "one-page.pdf"
+    document = fitz.open()
+    document.new_page(width=210 * mm, height=297 * mm)
+    document.save(broken)
+    document.close()
+    _assert_fail(check_ac5(broken), "ac5.electronic_pdf_pages")
+

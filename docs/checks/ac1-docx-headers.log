@@ -10,4 +10,4 @@ PASS ac1.default_page_fields  continuation header fields=['PAGE', 'NUMPAGES']
 PASS ac1.logo_dpi_300  effective logo dpi=801.5 (expect >=300, bitmap at 2x)
 PASS ac1.first_footer_contacts  first footer text=示范市示范新区示例大道 88 号 3 层  ·  电话 000-0000 000
 PASS ac1.continuation_footer_empty  continuation footer text=''
-PASS ac1.screenshots  letterhead-docx-p1.png=251781 bytes, letterhead-docx-p2.png=104578 bytes, identical=False
+PASS ac1.screenshots  letterhead-docx-p1.png=251781 bytes, letterhead-docx-p2.png=107361 bytes, identical=False

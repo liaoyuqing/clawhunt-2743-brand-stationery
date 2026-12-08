@@ -2,7 +2,6 @@
 source: clean copy of the repository (build outputs and caches excluded)
 environment: Python 3.11.9, packages from requirements.txt, LibreOffice export enabled via SOFFICE_BIN
 date: 2026-12-08 (UTC+8)
-
 == build_all
 [1/6] logo assets (600 dpi PNG for the DOCX headers)
     wordmark (2000, 284) px, mark (284, 284) px
@@ -13,23 +12,27 @@ date: 2026-12-08 (UTC+8)
     envelope_c4_print.pdf
 [4/6] electronic letterhead template and sample letter DOCX
     letterhead_template.docx, sample_letter.docx
-[5/6] DOCX to PDF previews
-    letterhead_template.pdf
-    sample_letter.pdf
+[5/6] DOCX to PDF: printable electronic letterhead and previews
+    letterhead_electronic.pdf
+    preview/letterhead_template.pdf
+    preview/sample_letter.pdf
 [6/6] acceptance screenshots under docs/checks/render
-    rendered 10 PNG files
+    rendered 12 PNG files
 BUILD=0
 == verify
-PASS hygiene.credentials  matches=[] (scanned 38 text files)
-PASS hygiene.local_paths  matches=[] (scanned 38 text files)
-PASS hygiene.loopback_hosts  matches=[] (scanned 38 text files)
-PASS hygiene.stubs  matches=[] (scanned 38 text files)
-PASS hygiene.hashes  matches=[] (scanned 38 text files)
+PASS hygiene.credentials  matches=[] (scanned 42 text files)
+PASS hygiene.local_paths  matches=[] (scanned 42 text files)
+PASS hygiene.loopback_hosts  matches=[] (scanned 42 text files)
+PASS hygiene.stubs  matches=[] (scanned 42 text files)
+PASS hygiene.hashes  matches=[] (scanned 42 text files)
 PASS hygiene.no_junk_dirs  junk directories=[]
 PASS letterhead.a4  page sizes=[(210.0, 297.0), (210.0, 297.0)] mm (expect 210x297)
 PASS letterhead.p1_contacts  page 1 contact bar found=True
 PASS letterhead.p2_page_number  page 2 footer text='第 2 页 / 共 2 页'
 PASS letterhead.vector_logo  raster images per page=[0, 0], vector paths per page=[6, 5]
+PASS ac5.electronic_pdf_pages  pages=2 (expect 2), %PDF- header=True, %%EOF trailer=True
+PASS ac5.electronic_pdf_a4  page sizes=[(210.01, 297.0), (210.01, 297.0)] mm (expect 210x297)
+PASS ac5.electronic_headers_differ  page1 contacts=True page2 contacts=False page2 page number=True brand=True fictional marker=True
 PASS ac1.titlePg  w:titlePg present=True
 PASS ac1.both_headers  header parts first/default = ['default', 'first']
 PASS ac1.first_distinct  first=word/header1.xml default=word/header2.xml
@@ -40,7 +43,7 @@ PASS ac1.default_page_fields  continuation header fields=['PAGE', 'NUMPAGES']
 PASS ac1.logo_dpi_300  effective logo dpi=801.5 (expect >=300, bitmap at 2x)
 PASS ac1.first_footer_contacts  first footer text=示范市示范新区示例大道 88 号 3 层  ·  电话 000-0000 000
 PASS ac1.continuation_footer_empty  continuation footer text=''
-PASS ac1.screenshots  letterhead-docx-p1.png=251781 bytes, letterhead-docx-p2.png=104578 bytes, identical=False
+PASS ac1.screenshots  letterhead-docx-p1.png=251781 bytes, letterhead-docx-p2.png=107361 bytes, identical=False
 PASS ac2.c4.page_size  media boxes=[(235.0, 330.0), (235.0, 330.0)] mm, expect (235.0, 330.0) mm (trim 229.0x324.0 + 3 mm bleed)
 PASS ac2.c4.trimbox  TrimBox=[(3.0, 3.0, 232.0, 327.0), (3.0, 3.0, 232.0, 327.0)] mm, expect (3, 3, 232.0, 327.0)
 PASS ac2.c4.crop_marks  segments inside the bleed band per page=[8, 8] (expect >=8)
@@ -67,7 +70,7 @@ PASS design.envelope-dl-back.svg  width x height=220.0x110.0 mm (expect 220x110)
 PASS design.envelope-c4-front.svg  width x height=229.0x324.0 mm (expect 229x324), <image> nodes=0, brand text=True
 PASS design.envelope-c4-back.svg  width x height=229.0x324.0 mm (expect 229x324), <image> nodes=0, brand text=True
 
-checks: 46, passed: 46, failed: 0
+checks: 49, passed: 49, failed: 0
 VERIFY=0
 == check_deliverables
 wrote docs\checks\summary.log
@@ -77,15 +80,16 @@ wrote docs\checks\ac1-docx-headers.log
 wrote docs\checks\ac2-envelope-bleed.log
 wrote docs\checks\ac3-sample-pagination.log
 wrote docs\checks\ac4-fiction.log
+wrote docs\checks\ac5-electronic-pdf.log
 wrote docs\checks\design-sources.log
 wrote docs\checks\sizes.log
 wrote docs\checks\docx-structure.log
 wrote docs\checks\renders.log
 
-checks=46 passed=46 failed=0
+checks=49 passed=49 failed=0
 CHECK=0
 == pytest
-......................                                                   [100%]
+........................                                                 [100%]
 ============================== warnings summary ===============================
 <frozen importlib._bootstrap>:241
 <frozen importlib._bootstrap>:241
@@ -99,6 +103,6 @@ CHECK=0
   <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-22 passed, 5 warnings in 0.77s
+24 passed, 5 warnings in 0.64s
  
 PYTEST=0

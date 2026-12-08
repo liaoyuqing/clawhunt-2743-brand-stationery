@@ -414,6 +414,54 @@ def check_letterhead_pdf(path: Path) -> list[Result]:
     return results
 
 
+# ------------------------------------------------------------------ electronic print PDF
+def check_ac5(electronic: Path) -> list[Result]:
+    """The .docx template exported to a directly printable A4 PDF."""
+    if not electronic.exists():
+        return [Result("ac5.electronic_pdf_pages", False, "missing " + electronic.name)]
+    raw = electronic.read_bytes()
+    sizes = _page_sizes_mm(electronic)
+    header_ok = raw.startswith(b"%PDF-")
+    tail_ok = raw.rstrip().endswith(b"%%EOF")
+    results: list[Result] = [
+        Result(
+            "ac5.electronic_pdf_pages",
+            len(sizes) == 2 and header_ok and tail_ok,
+            "pages=" + str(len(sizes)) + " (expect 2), %PDF- header=" + str(header_ok)
+            + ", %%EOF trailer=" + str(tail_ok),
+        ),
+        Result(
+            "ac5.electronic_pdf_a4",
+            len(sizes) == 2 and all(_close(width, 210.0) and _close(height, 297.0) for width, height in sizes),
+            "page sizes=" + str(sizes) + " mm (expect 210x297)",
+        ),
+    ]
+    texts = _pdf_texts(electronic)
+    page1 = texts[0] if texts else ""
+    page2 = texts[1] if len(texts) > 1 else ""
+    differs = (
+        bool(page1)
+        and bool(page2)
+        and page1 != page2
+        and CONTACT_PHRASE in page1
+        and CONTACT_PHRASE not in page2
+        and "第 2 页" in page2
+    )
+    brand = "MERIDIAN" in (page1 + page2)
+    marker = "（虚构）" in (page1 + page2)
+    results.append(
+        Result(
+            "ac5.electronic_headers_differ",
+            differs and brand and marker,
+            "page1 contacts=" + str(CONTACT_PHRASE in page1)
+            + " page2 contacts=" + str(CONTACT_PHRASE in page2)
+            + " page2 page number=" + str("第 2 页" in page2)
+            + " brand=" + str(brand) + " fictional marker=" + str(marker),
+        )
+    )
+    return results
+
+
 # ------------------------------------------------------------------ design sources
 DESIGN_FILES = {
     "letterhead-first.svg": (210, 297),
@@ -517,10 +565,12 @@ def run_all(root: Path) -> list[Result]:
         "sample": root / "out" / "sample_letter.docx",
         "template_pdf": root / "out" / "preview" / "letterhead_template.pdf",
         "sample_pdf": root / "out" / "preview" / "sample_letter.pdf",
+        "electronic": root / "out" / "letterhead_electronic.pdf",
     }
     renders = root / "docs" / "checks" / "render"
     results = check_hygiene(root)
     results += check_letterhead_pdf(env["letterhead"])
+    results += check_ac5(env["electronic"])
     results += check_ac1(env["template"], renders)
     results += check_ac2({"DL": env["dl"], "C4": env["c4"]})
     results += check_ac3(env["sample"], env["sample_pdf"], renders)
